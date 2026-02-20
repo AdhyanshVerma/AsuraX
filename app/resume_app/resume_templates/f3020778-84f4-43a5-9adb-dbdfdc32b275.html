@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linda Price - Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <style>/* Reset and Base Styles */* {margin: 0;padding: 0;box-sizing: border-box;-webkit-print-color-adjust: exact;print-color-adjust: exact;}body {font-family: 'Roboto', sans-serif;color: #444;background-color: #fcefe6;/* Nice creamy peach background for light theme */background-color: #f7f5ef;/* Or a more paper like off-white */line-height: alpha(1.5);display: flex;justify-content: center;padding: 20px;}.resume-container {width: 210mm;/* A4 Width */min-height: 297mm;/* A4 Height */background: #f7f5ef;/* Main background color */box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);position: relative;padding: 40px;}/* Header Grid */.header-section {display: flex;justify-content: space-between;margin-bottom: 50px;height: 350px;/* Force consistent height for image fitting */position: relative;}/* Header Text Area */.header-content {width: 50%;position: relative;padding-top: 40px;z-index: 10;}.greeting {font-family: 'Playfair Display', serif;font-size: 3.5rem;font-weight: 700;color: #ff6b6b;/* Bright red-pink */line-height: 0.95;margin-bottom: 30px;text-transform: uppercase;letter-spacing: -1px;}.accent-bar {width: 60px;height: 15px;background-color: #ffb7b2;/* Lighter shade for accent block */position: absolute;top: 55px;/* Adjust to overlap title nicely if we want */left: 200px;/* Based on visual placement */z-index: -1;/* Actually visually it looks like a separate block, maybe just margin-bottom? *//* Let's reposition it relative to the title */display: none;/* Let's rely on the image background accent */}/* Repositioning the little block next to title */.greeting::after {content: '';display: block;width: 80px;height: 20px;background-color: #ff8c82;/* The salmon block */position: absolute;top: 30px;left: 280px;/* Offset right of "HELLO!" */}.quote {font-style: italic;font-size: 0.9rem;color: #777;margin-top: 40px;border-top: 1px solid #ddd;/* Maybe a separator? No */}/* Header Image Area */.header-image {width: 45%;/* Slightly less than half */position: absolute;top: -40px;/* Bleed to top */right: -40px;/* Bleed to right edge */height: 100%;/* Cover header height */overflow: hidden;/* Actually the image is a tall rectangle. Let's precise fit it. */height: 480px;/* Taller than header section, pushes down content? No, image is overlay */z-index: 5;}/* Wait, layout is simpler. It's columns.Left col: "HELLO...", Quote, Content   Right col: Image, Content.  Let's restructure HTML slightly if needed or use absolute positioning for image.   The image goes down quite a bit.*/.header-image {/* Let's make it fixed positioning relative to container top right */position: absolute;top: 60px;right: 40px;width: 240px;height: 350px;/* Background block behind image */}.image-bg-accent {position: absolute;top: -20px;left: -20px;width: 100%;height: 80%;background-color: #ddd;/* Gray block behind image in light mode? Or the beige? *//* Looking at image, there's a gray block BEHIND image in light mode? No, it's just shadow or the block *//* Actually, there is a block of color extending from the image ... the salmon block is near "HELLO" */display: none;}.profile-pic {width: 100%;height: 100%;object-fit: cover;filter: grayscale(100%);/* B&W photo for light theme */}/* Main Grid Layout */.content-grid {display: grid;grid-template-columns: 2fr 1fr;/* 2/3 Text, 1/3 sidebar ish */gap: 40px;margin-top: 20px;/* Give space for image */}/* Left Column */.main-column {/* Padding right to not hit image area if it extends down? */}.section-block {margin-bottom: 40px;}.section-title {font-size: 0.9rem;text-transform: uppercase;color: #ff6b6b;/* Accent color title */background-color: #ffe6e6;/* Highlight background for title */display: inline-block;padding: 2px 8px;margin-bottom: 15px;font-weight: 700;}.section-text {font-size: 0.9rem;color: #555;line-height: 1.6;}/* Experience Items */.job-item {margin-bottom: 25px;}.job-years {font-size: 0.8rem;font-weight: 700;display: block;margin-bottom: 2px;}.job-pos {font-size: 1rem;font-weight: 700;margin-bottom: 2px;}.company-name {font-size: 0.85rem;font-style: italic;color: #666;margin-bottom: 8px;}.job-desc {font-size: 0.85rem;margin-bottom: 8px;}.job-list {list-style: none;font-size: 0.85rem;padding-left: 10px;}.job-list li::before {content: '- ';}/* Right Column (Sidebar) */.side-column {padding-top: 350px;/* Push down content below image */}/* References */.ref-item {margin-top: 10px;font-size: 0.85rem;}.ref-name {font-weight: 700;}.ref-details {color: #666;}/* Alignment tweak: Ensure contact is clean */.contact-list {list-style: none;font-size: 0.85rem;}.contact-list li {margin-bottom: 10px;display: flex;/* Icon align */align-items: flex-start;}.contact-list i {width: 20px;/* Fixed width for icon */margin-top: 3px;color: #444;}/* Print Styles */@media print {body {margin: 0;padding: 0;background: white;}.resume-container {width: 100%;max-width: 100%;box-shadow: none;margin: 0;border: none;padding: 30px 40px;/* Adjust print padding */}.section-title {background-color: #ffe6e6 !important;color: #ff6b6b !important;-webkit-print-color-adjust: exact;}.greeting {color: #ff6b6b !important;/* Force red */}.greeting::after {background-color: #ff8c82 !important;-webkit-print-color-adjust: exact;}}</style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="resume-container">
+
+        <header class="header-section">
+            <div class="header-content">
+                <h1 class="greeting">HELLO!<br>I'M LINDA<br>PRICE.</h1>
+                <div class="accent-bar"></div>
+                <p class="quote">"The purpose of our lives is to be happy"</p>
+            </div>
+            <div class="header-image">
+                <div class="image-bg-accent"></div>
+                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Linda Price" class="profile-pic">
+            </div>
+        </header>
+
+        <div class="content-grid">
+
+            <section class="main-column">
+
+                <div class="section-block">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-text">
+                        Lorem ipsum dolor sit amet, consectetuer adipiscing sed diam nonummy nibh euismod tincidunt ut
+                        laoreet dolore aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation
+                        ullamcorper nibh.
+                    </p>
+                </div>
+
+                <div class="section-block">
+                    <h2 class="section-title">Work Experience Continued</h2>
+
+                    <div class="job-item">
+                        <span class="job-years">2027-2028</span>
+                        <h3 class="job-pos">Position Or Title</h3>
+                        <p class="company-name">Company Name, City Name</p>
+                        <p class="job-desc">
+                            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod
+                            tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim.
+                        </p>
+                        <ul class="job-list">
+                            <li>Lorem ipsum dolor sit amet, consectetuer adipiscing.</li>
+                            <li>Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</li>
+                        </ul>
+                    </div>
+
+                    <div class="job-item">
+                        <span class="job-years">2023-2026</span>
+                        <h3 class="job-pos">Position Or Title</h3>
+                        <p class="company-name">Company Name, City Name</p>
+                        <p class="job-desc">
+                            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod
+                            tincidunt ut.
+                            Saepe eveniet fusce tot fuga, praesentium omnis est.
+                        </p>
+                    </div>
+
+                    <div class="section-block references-block">
+                        <h2 class="section-title">References</h2>
+                        <div class="ref-item">
+                            <h3 class="ref-name">Michael Brown</h3>
+                            <p class="ref-details">Company Name, City Name</p>
+                            <p class="ref-details">+00 123 456789, yourmail@example.com</p>
+                            <p class="ref-desc">Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <aside class="side-column">
+
+                <!-- Spacer to align with content maybe, or just flow naturally -->
+                <div class="section-block sidebar-block">
+                    <h2 class="section-title">Other</h2>
+                    <p class="section-text">
+                        Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod
+                        tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam.
+                    </p>
+                </div>
+
+                <div class="section-block sidebar-block contact-block">
+                    <h2 class="section-title">Contact</h2>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-phone-alt"></i> Phone: 00 123 456789</li>
+                        <li><i class="fas fa-envelope"></i> yourmail@example.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Your Location, City Name</li>
+                    </ul>
+                </div>
+
+            </aside>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

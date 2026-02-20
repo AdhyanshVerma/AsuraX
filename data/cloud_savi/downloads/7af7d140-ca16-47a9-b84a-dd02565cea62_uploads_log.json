@@ -1,0 +1,109 @@
+[
+  {
+    "timestamp": "2026-01-26T07:17:14.703135",
+    "duration_sec": 4.98,
+    "status": "error",
+    "original_filename": "h (2).txt",
+    "sender_email": "string",
+    "error": "The sender email must be a valid email address."
+  },
+  {
+    "timestamp": "2026-01-26T07:18:09.089438",
+    "duration_sec": 8.16,
+    "status": "success",
+    "original_filename": "h (2).txt",
+    "sender_email": "random@gmail.com",
+    "share_url": "https://sendkaro.com/d/48lDXUhfjOJrkl",
+    "extracted_details": {
+      "File Name": "temp_febadbb597bc41f6b79ba7aa80094a38_h (2).txt",
+      "Expiration Date": "02 Feb, 2026 02:18 AM",
+      "Upload Date": "26 Jan, 2026 02:18 AM",
+      "CSRF Token": "Nw6X5hWEDcm6itLlW2lZyA5b7d9K5JgKG5LdPnOf",
+      "Transfer ID": "48lDXUhfjOJrkl",
+      "File ID(s)": [
+        "KGRb4zmJeBLZ"
+      ]
+    },
+    "file_id_internal": "O5xe7O9Ge7rJ"
+  },
+  {
+    "timestamp": "2026-01-26T07:25:17.933589",
+    "duration_sec": 5.9,
+    "status": "error",
+    "original_filename": "Std 9 Social Sci BP of QP T-2 (2025-26) (1).docx",
+    "sender_email": "string",
+    "error": "The sender email must be a valid email address."
+  },
+  {
+    "timestamp": "2026-01-26T07:26:07.146761",
+    "duration_sec": 5.3,
+    "status": "error",
+    "original_filename": "Std 9 Social Sci BP of QP T-2 (2025-26) (1).docx",
+    "sender_email": "string",
+    "error": "The sender email must be a valid email address."
+  },
+  {
+    "timestamp": "2026-01-26T07:30:53.489687",
+    "duration_sec": 4.4,
+    "status": "error",
+    "original_filename": "Std 9 Social Sci BP of QP T-2 (2025-26) (1).docx",
+    "sender_email_provided": "string",
+    "sender_email_used": "string",
+    "error": "The sender email must be a valid email address."
+  },
+  {
+    "timestamp": "2026-01-26T07:31:17.733538",
+    "duration_sec": 6.02,
+    "status": "error",
+    "original_filename": "Std 9 Social Sci BP of QP T-2 (2025-26) (1).docx",
+    "sender_email_provided": "string",
+    "sender_email_used": "string",
+    "error": "The sender email must be a valid email address."
+  },
+  {
+    "timestamp": "2026-01-26T07:32:14.719180",
+    "duration_sec": 5.4,
+    "status": "error",
+    "original_filename": "temp_febadbb597bc41f6b79ba7aa80094a38_h 2.txt",
+    "sender_email_provided": "string",
+    "sender_email_used": "string",
+    "error": "The sender email must be a valid email address."
+  },
+  {
+    "timestamp": "2026-01-26T07:32:56.706112",
+    "duration_sec": 4.36,
+    "status": "error",
+    "original_filename": "temp_febadbb597bc41f6b79ba7aa80094a38_h 2.txt",
+    "sender_email_provided": "string",
+    "sender_email_used": "string",
+    "error": "The sender email must be a valid email address."
+  },
+  {
+    "timestamp": "2026-01-26T07:33:17.374601",
+    "duration_sec": 5.76,
+    "status": "error",
+    "original_filename": "Std 9 Social Sci BP of QP T-2 (2025-26) (1).docx",
+    "sender_email_provided": "string",
+    "sender_email_used": "string",
+    "error": "The sender email must be a valid email address."
+  },
+  {
+    "timestamp": "2026-01-26T07:35:24.002990",
+    "duration_sec": 7.5,
+    "status": "success",
+    "original_filename": "h (2).txt",
+    "sender_email_provided": "random@gmail.com",
+    "sender_email_used": "random@gmail.com",
+    "sendkaro_url": "https://sendkaro.com/d/7lkOjySX5p87ZM",
+    "server_share_url": "http://127.0.0.1:8080/download?share_url=https://sendkaro.com/d/7lkOjySX5p87ZM",
+    "extracted_details": {
+      "File Name": "temp_87719c70e6a2498ab4ae575fe09fff4b_h (2).txt",
+      "Expiration Date": "02 Feb, 2026 02:35 AM",
+      "CSRF Token": "LorQbnj81y0al4U6xceQNyEdJ33yBgWzT8vh3D7c",
+      "Transfer ID": "7lkOjySX5p87ZM",
+      "File ID(s)": [
+        "QK9b6BoNbEvY"
+      ]
+    }
+  }
+]

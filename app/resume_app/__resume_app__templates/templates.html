@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Template | AsuraX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/utils.js"></script>
+    <style>
+        .template-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+            padding-bottom: 50px;
+        }
+
+        .template-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .template-card:hover {
+            transform: scale(1.03);
+        }
+
+        .template-preview {
+            height: 350px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        /* Mock Template visual */
+        .mock-line {
+            height: 8px;
+            background: #ddd;
+            border-radius: 4px;
+        }
+
+        .mock-block {
+            background: #eee;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="nav-wrapper">
+        <nav class="nav-glass">
+            <a href="/" class="nav-link">Home</a>
+            <a href="/resume-ai" class="nav-link">Resume Writer</a>
+            <a href="/resume-ai/templates" class="nav-link active">Templates</a>
+            <a href="/resume-ai/login" class="nav-link">My Resumes</a>
+            <!-- Button was here -->
+        </nav>
+    </div>
+
+    <div class="container" style="margin-top: 120px; flex: 1;">
+        <div class="glass-container">
+            <div style="text-align: center;">
+                <h1>Choose a Template</h1>
+                <p>Select a design that fits your professional persona.</p>
+            </div>
+
+            <div class="template-grid">
+                <!-- Template 1: Minimalist -->
+                <div class="glass-card template-card">
+                    <div class="template-preview" style="background: #ffffff;">
+                        <div style="padding: 20px;">
+                            <div
+                                style="font-family: serif; font-weight: bold; font-size: 14px; color: #000; margin-bottom: 5px;">
+                                JOHN DOE</div>
+                            <div style="font-size: 8px; color: #666; margin-bottom: 15px; letter-spacing: 1px;">SOFTWARE
+                                ENGINEER</div>
+
+                            <div style="border-bottom: 1px solid #000; margin-bottom: 8px;"></div>
+
+                            <div style="display: flex; flex-direction: column; gap: 8px;">
+                                <div class="mock-line" style="width: 100%; height: 4px; background: #333;"></div>
+                                <div class="mock-line" style="width: 90%; height: 4px; background: #ddd;"></div>
+                                <div class="mock-line" style="width: 95%; height: 4px; background: #ddd;"></div>
+                            </div>
+
+                            <div style="margin-top: 15px;">
+                                <div class="mock-line"
+                                    style="width: 30%; height: 6px; background: #333; margin-bottom: 4px;"></div>
+                                <div class="mock-line" style="width: 100%; height: 4px; background: #ddd;"></div>
+                                <div class="mock-line" style="width: 100%; height: 4px; background: #ddd;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="margin-top: 1rem; text-align: center;">
+                        <h3>Minimalist</h3>
+                        <p style="font-size: 0.8rem;">Clean, classic, and elegant.</p>
+                        <a href="/resume-ai/editor?template=minimal" class="btn btn-glass"
+                            style="padding: 8px 16px; font-size: 0.8rem;">Select</a>
+                        <span style="font-size: 0.7rem; margin-left: 10px; color: #aaa;">Free</span>
+                    </div>
+                </div>
+
+                <!-- Template 2: Professional (ATS Friendly) -->
+                <div class="glass-card template-card">
+                    <div class="template-preview" style="background: #fff;">
+                        <div style="padding: 20px;">
+                            <div
+                                style="text-align: center; border-bottom: 2px solid #333; padding-bottom: 10px; margin-bottom: 10px;">
+                                <div style="font-weight: bold; font-size: 16px; color: #000;">JANE SMITH</div>
+                                <div style="font-size: 8px; color: #555;">New York, NY | (555) 123-4567</div>
+                            </div>
+
+                            <div style="display: flex; flex-direction: column; gap: 10px;">
+                                <div>
+                                    <div style="font-weight: bold; font-size: 10px; color: #333; margin-bottom: 2px;">
+                                        EXPERIENCE</div>
+                                    <div class="mock-line" style="width: 100%; height: 4px; background: #eee;"></div>
+                                    <div class="mock-line"
+                                        style="width: 100%; height: 4px; background: #eee; margin-top: 2px;"></div>
+                                </div>
+                                <div>
+                                    <div style="font-weight: bold; font-size: 10px; color: #333; margin-bottom: 2px;">
+                                        EDUCATION</div>
+                                    <div class="mock-line" style="width: 80%; height: 4px; background: #eee;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="margin-top: 1rem; text-align: center;">
+                        <h3>Professional</h3>
+                        <p style="font-size: 0.8rem;">ATS-optimized & structured.</p>
+                        <a href="/resume-ai/editor?template=professional" class="btn btn-glass"
+                            style="padding: 8px 16px; font-size: 0.8rem;">Select</a>
+                        <span style="font-size: 0.7rem; margin-left: 10px; color: #aaa;">Free</span>
+                    </div>
+                </div>
+
+                <!-- Template 3: Modern -->
+                <div class="glass-card template-card">
+                    <div class="template-preview" style="background: #f4f4f9; display: flex;">
+                        <div
+                            style="width: 35%; background: #2c3e50; height: 100%; padding: 15px 10px; box-sizing: border-box;">
+                            <div
+                                style="width: 40px; height: 40px; background: rgba(255,255,255,0.2); border-radius: 50%; margin: 0 auto 15px auto;">
+                            </div>
+                            <div class="mock-line"
+                                style="width: 80%; height: 4px; background: rgba(255,255,255,0.3); margin: 0 auto 5px auto;">
+                            </div>
+                            <div class="mock-line"
+                                style="width: 60%; height: 4px; background: rgba(255,255,255,0.3); margin: 0 auto;">
+                            </div>
+                        </div>
+                        <div style="width: 65%; padding: 20px;">
+                            <div style="font-weight: bold; font-size: 18px; color: #2c3e50; margin-bottom: 5px;">ALEX
+                            </div>
+                            <div style="height: 2px; width: 100%; background: #2c3e50; margin-bottom: 15px;"></div>
+                            <div class="mock-line"
+                                style="width: 90%; height: 5px; background: #ccc; margin-bottom: 5px;">
+                            </div>
+                            <div class="mock-line" style="width: 80%; height: 5px; background: #ccc;"></div>
+                        </div>
+                    </div>
+                    <div style="margin-top: 1rem; text-align: center;">
+                        <h3>Modern</h3>
+                        <p style="font-size: 0.8rem;">Sleek sidebar layout.</p>
+                        <a href="/resume-ai/editor?template=modern" class="btn btn-glass"
+                            style="padding: 8px 16px; font-size: 0.8rem;">Select</a>
+                        <span style="font-size: 0.7rem; margin-left: 10px; color: gold;">Pro</span>
+                    </div>
+                </div>
+
+                <!-- Template 4: Creative -->
+                <div class="glass-card template-card">
+                    <div class="template-preview" style="background: #fff; position: relative; overflow: hidden;">
+                        <div
+                            style="position: absolute; top: -20px; right: -20px; width: 100px; height: 100px; background: #6c5ce7; border-radius: 50%; opacity: 0.2;">
+                        </div>
+                        <div style="padding: 20px;">
+                            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 20px;">
+                                <div style="width: 50px; height: 50px; background: #6c5ce7; border-radius: 12px;"></div>
+                                <div>
+                                    <div style="font-weight: bold; font-size: 14px; color: #000;">SAM ROSE</div>
+                                    <div style="font-size: 9px; color: #6c5ce7;">DESIGNER</div>
+                                </div>
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                                <div class="mock-block" style="height: 60px; background: #f0f0f0;"></div>
+                                <div class="mock-block" style="height: 60px; background: #f0f0f0;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="margin-top: 1rem; text-align: center;">
+                        <h3>Creative</h3>
+                        <p style="font-size: 0.8rem;">Bold and artistic.</p>
+                        <a href="/resume-ai/editor?template=creative" class="btn btn-glass"
+                            style="padding: 8px 16px; font-size: 0.8rem;">Select</a>
+                        <span style="font-size: 0.7rem; margin-left: 10px; color: gold;">Pro</span>
+                    </div>
+                </div>
+            </div>
+            <div class="for-more-btn">
+                <center><a href="/resume-ai/templates-more" class="btn btn btn-glass">More</a></center>
+            </div>
+        </div>
+    </div>
+
+    <br><br>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <a href="/" class="footer-logo">AsuraX</a>
+                <p style="font-size: 0.9rem; max-width: 300px;">
+                    Empowering careers with AI-driven resume building technology. Simple, fast, and professional.
+                </p>
+                <p style="font-size: 0.8rem; color: var(--text-muted);">© 2026 AsuraX. All rights reserved.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Product</h4>
+                <ul>
+                    <li><a href="/resume-ai">Resume Builder</a></li>
+                    <li><a href="/resume-ai/templates">Templates</a></li>
+                    <li><a href="/cloud-savi">Cloud Savi</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="/about">About Us</a></li>
+                    <li><a href="/dev-me">Developers</a></li>
+                    <li><a href="/privacy-policy">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <!-- Theme Toggle Button -->
+    <button id="theme-toggle-btn" class="theme-toggle" onclick="toggleTheme()" title="Toggle Theme">☀️</button>
+
+</body>
+
+</html>

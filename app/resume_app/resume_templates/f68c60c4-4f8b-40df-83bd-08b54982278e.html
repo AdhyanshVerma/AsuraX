@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linda Price - Resume (Dark)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Reset and Base Styles */* {margin: 0;padding: 0;box-sizing: border-box;-webkit-print-color-adjust: exact;print-color-adjust: exact;}body {font-family: 'Roboto', sans-serif;color: #ccc;/* Light gray text */background-color: #2b2e35;/* Dark slate background */line-height: 1.6;display: flex;justify-content: center;padding: 40px;}.resume-container {width: 210mm;min-height: 297mm;background: #33363d;/* Slightly lighter than body background for container */box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);position: relative;padding: 40px;color: #e0e0e0;}/* Header Grid */.header-section {display: flex;justify-content: space-between;margin-bottom: 50px;height: 350px;position: relative;}/* Header Text Area */.header-content {width: 55%;position: relative;z-index: 10;padding-top: 40px;}.greeting {font-family: 'Playfair Display', serif;font-size: 3.5rem;font-weight: 700;color: #d4be66;/* Gold/Mustard */line-height: 0.95;margin-bottom: 30px;display: inline-block;position: relative;}/* Little accent block next to HELLO */.greeting::after {content: '';display: block;width: 60px;height: 15px;background-color: #d4ce7c;/* Lighter gold */position: absolute;top: 30px;/* Aligned with first line */left: 280px;opacity: 0.8;}.quote {font-style: italic;font-size: 0.85rem;color: #999;margin-top: 20px;}/* Image Area */.header-image-container {position: absolute;top: 40px;right: 0;width: 250px;height: 380px;}/* Background Block behind image (Yellow/Beige in reference) */.color-block {position: absolute;top: 40px;left: -30px;width: 100px;height: 80%;background-color: #e6dcb1;z-index: 0;}.profile-pic {width: 100%;height: 100%;object-fit: cover;position: relative;z-index: 1;/* In dark mode, image is full color */}/* Main Grid Layout */.content-grid {display: grid;grid-template-columns: 1.8fr 1fr;gap: 50px;margin-top: 60px;/* Space after image area */}/* Left Column */.main-column {padding-right: 20px;}.section-block {margin-bottom: 40px;}.section-title {font-size: 0.9rem;text-transform: uppercase;color: #d4be66;/* Gold */border-bottom: 1px solid #444;/* Subtle line */padding-bottom: 5px;margin-bottom: 15px;font-weight: 700;letter-spacing: 1px;display: inline-block;/* Or block with width? inline looks cleaner here */background: transparent;/* No background in dark mode usually, or maybe a dark highlight */padding: 2px 0;}/* In reference, titles have a highlight background?Let's check image. "About Me" has a yellow background in dark mode too?   Actually, in dark mode (right side of ref), "About Me" has a transparent backgroundand yellow text. "Work Experience Continued" has yellow text, underline.   Wait, the "Hello" is yellow text.   Let's stick to yellow text, maybe a small border bottom.*/.section-title {background-color: rgba(212, 190, 102, 0.1);/* Very subtle background */padding: 2px 8px;border-bottom: none;}.section-text {font-size: 0.9rem;color: #bbb;}/* Experience */.job-item {margin-bottom: 30px;position: relative;padding-left: 15px;border-left: 1px solid #555;}.job-years {font-size: 0.75rem;color: #888;margin-bottom: 2px;display: block;}.job-pos {font-size: 1rem;font-weight: 600;color: #fff;margin-bottom: 2px;}.company-name {font-size: 0.85rem;color: #aaa;margin-bottom: 8px;}.job-desc,.job-list {font-size: 0.85rem;color: #ccc;}.job-list {margin-top: 5px;padding-left: 15px;}/* Right Column (Sidebar) handled by grid layout */.side-column .section-block {margin-top: 20px;}.skill-list-simple {list-style: none;margin-top: 10px;}.skill-list-simple li {background: #444;color: #ddd;padding: 4px 8px;margin-bottom: 5px;font-size: 0.8rem;display: inline-block;border-radius: 3px;}.contact-list {list-style: none;font-size: 0.85rem;}.contact-list li {margin-bottom: 12px;display: flex;align-items: flex-start;}.contact-list i {color: #d4be66;margin-right: 10px;margin-top: 3px;}/* References */.ref-name {color: #fff;font-size: 0.9rem;}/* Print Styles */@media print {body {background-color: #33363d !important;/* Force dark bg if user wants dark print? *//* Usually print is on white paper. But user asked for "pdf for both".If it's a dark resume, it should print dark. */margin: 0;padding: 0;-webkit-print-color-adjust: exact !important;print-color-adjust: exact !important;}.resume-container {width: 100%;max-width: 100%;box-shadow: none;margin: 0;background-color: #33363d !important;color: #e0e0e0 !important;}/* Ensure text colors are forced */h1,h2,h3,p,span,div {color: inherit;/* Respect parent color */}.greeting {color: #d4be66 !important;}}
+    </style>
+</head>
+
+<body>
+
+    <div class="resume-container">
+
+        <header class="header-section">
+            <div class="header-content">
+                <h1 class="greeting">HELLO!<br>I'M LINDA<br>PRICE.</h1>
+                <p class="quote">"The purpose of our lives is to be happy"</p>
+            </div>
+
+            <div class="header-image-container">
+                <div class="color-block"></div>
+                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Linda Price" class="profile-pic">
+            </div>
+        </header>
+
+        <div class="content-grid">
+
+            <section class="main-column">
+
+                <div class="section-block about-block">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-text">
+                        Lorem ipsum dolor sit amet, consectetuer adipiscing sed diam nonummy nibh euismod tincidunt ut
+                        laoreet dolore aliquame rat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation
+                        ullamcorper nibh.
+                    </p>
+                </div>
+
+                <div class="section-block experience-block">
+                    <h2 class="section-title">Work Experience Continued</h2>
+
+                    <div class="job-item">
+                        <span class="job-years">2027-2028</span>
+                        <h3 class="job-pos">Position Or Title</h3>
+                        <p class="company-name">Company Name, City Name</p>
+                        <p class="job-desc">
+                            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod
+                            tincidunt ut laoreet dolore magna aliquam erat volutpat.
+                        </p>
+                        <ul class="job-list">
+                            <li>Lorem ipsum dolor sit amet, consectetuer adipiscing.</li>
+                            <li>Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</li>
+                        </ul>
+                    </div>
+
+                    <div class="job-item">
+                        <span class="job-years">2023-2026</span>
+                        <h3 class="job-pos">Position Or Title</h3>
+                        <p class="company-name">Company Name, City Name</p>
+                        <p class="job-desc">
+                            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod
+                            tincidunt ut. Saepe eveniet fusce tot fuga.
+                        </p>
+                    </div>
+
+                    <div class="section-block references-block">
+                        <h2 class="section-title">References</h2>
+                        <div class="ref-item">
+                            <h3 class="ref-name">Michael Brown</h3>
+                            <p class="ref-details">Company Name, City Name</p>
+                            <p class="ref-details">+00 123 456789, yourmail@example.com</p>
+                            <p class="ref-desc">Lorem ipsum dolor sit amet, consectetuer.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <aside class="side-column">
+
+                <div class="section-block sidebar-block">
+                    <h2 class="section-title">Other</h2>
+                    <p class="section-text">
+                        Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod
+                        tincidunt ut laoreet dolore magna aliquam erat volutpat.
+                    </p>
+                    <ul class="skill-list-simple">
+                        <li>Design Thinking</li>
+                        <li>User Research</li>
+                        <li>Prototyping</li>
+                    </ul>
+                </div>
+
+                <div class="section-block sidebar-block contact-block">
+                    <h2 class="section-title">Contact</h2>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-phone-alt"></i> 00 123 456789</li>
+                        <li><i class="fas fa-envelope"></i> yourmail@example.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Your Location, City Name</li>
+                    </ul>
+                </div>
+
+            </aside>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

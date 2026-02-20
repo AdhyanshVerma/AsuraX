@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AsuraX | AI Resume Writer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./static/style.css">
+    <script src="./static/utils.js"></script>
+    <style>
+        .hero-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            min-height: 80vh;
+        }
+
+        .hero-visual {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-height: 50px;
+            width: inherit;
+        }
+
+
+        .floating-card {
+            position: absolute;
+            width: 300px;
+            animation: floatCard 6s ease-in-out infinite;
+            z-index: 2;
+        }
+
+        .card-1 {
+            top: 5%;
+            right: 5%;
+            animation-delay: 0s;
+        }
+
+        .card-2 {
+            bottom: 15%;
+            left: 5%;
+            animation-delay: 2s;
+            z-index: 1;
+        }
+
+        .card-3 {
+            bottom: 40%;
+            right: -10%;
+            width: 200px;
+            animation-delay: 4s;
+            z-index: 0;
+            filter: blur(2px);
+            opacity: 0.8;
+        }
+
+        .card-4 {
+            top: 5.5%;
+            right: 5%;
+            animation-delay: 0.5s;
+        }
+
+        @keyframes floatCard {
+
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-20px) rotate(2deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Floating Navigation -->
+    <div class="nav-wrapper">
+        <nav class="nav-glass">
+            <a href="/" class="nav-link active">Home</a>
+            <a href="/resume-ai" class="nav-link">Resume AI</a>
+            <a href="/cloud-savi" class="nav-link">Cloud Savi</a>
+            <a href="/about" class="nav-link">About Us</a>
+            <a href="/privacy-policy" class="nav-link"><span>Privacy Policy</span></a>
+            <a href="/dev-me" class="nav-link"><span>Developer</span></a>
+
+        </nav>
+    </div>
+
+    <div class="glass-container">
+        <div class="container" style="margin-top: 120px; flex: 1;">
+            <main class="hero-section">
+                <div class="hero-content">
+                    <h1 style="cursor: pointer;">Craft Your Future with <span class="text-gradient">AsuraX</span></h1>
+                    <p style="cursor: pointer;">Advanced AI-powered resume builder. Create professional, ATS-friendly
+                        resumes in minutes with our
+                        premium templates and intelligent writing assistant.</p>
+
+                    <div class="flex gap-4 mt-4">
+                        <a href="/resume-ai" class="btn btn-primary">Start Building Free</a>
+                        <a href="/resume-ai/templates" class="btn btn-glass">View Templates</a>
+                    </div>
+
+                    <div class="mt-8 flex gap-4" style="opacity: 0.8;">
+                        <div class="glass-panel" style="padding: 15px 25px; cursor: pointer;">
+                            <h3>100k+</h3>
+                            <span style="font-size: 0.9rem; color: var(--text-muted);">Resumes Built</span>
+                        </div>
+                        <div class="glass-panel" style="padding: 15px 25px; cursor: pointer;">
+                            <h3>Free</h3>
+                            <span style="font-size: 0.9rem; color: var(--text-muted);">Forever</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <!-- Main Card -->
+
+                    <div class="glass-card floating-card card-1">
+                        <div
+                            style="width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(45deg, #ff3333, #ffe600);">
+                        </div>
+                        <div>
+                            <h4 style="margin:0; font-size: 1.1rem; cursor: pointer;">Adhyansh V.</h4>
+                            <span style="font-size: 0.8rem; color: var(--text-muted); cursor: pointer;">Full Stack
+                                Dev</span>
+                        </div>
+                        <div
+                            style="height: 8px; background: rgba(255,255,255,0.1); border-radius: 4px; margin-bottom: 10px; width: 100%;">
+                        </div>
+                        <div
+                            style="height: 8px; background: rgba(255,255,255,0.1); border-radius: 4px; margin-bottom: 10px; width: 80%;">
+                        </div>
+                        <div style="height: 8px; background: rgba(255,255,255,0.05); border-radius: 4px; width: 60%;">
+                        </div>
+                    </div>
+
+                    <!-- Secondary Card -->
+                    <div class="glass-card floating-card card-2" style="backdrop-filter: blur(8px);">
+                        <div class="flex align-center gap-2 mb-2">
+                            <div
+                                style="width: 30px; height: 30px; border-radius: 8px; background: var(--accent-color); display: flex; align-items: center; justify-content: center; cursor: pointer;">
+                                <span style="font-size: 1.2rem;">🚀</span>
+                            </div>
+                            <h4 style="margin:0; font-size: 1rem; cursor: pointer;">Skills</h4>
+                        </div>
+                        <div class="flex flex-wrap gap-1">
+                            <span
+                                style="background: rgba(255,255,255,0.1); padding: 4px 10px; border-radius: 20px; font-size: 0.8rem; cursor: pointer;">PyThon</span>
+                            <span
+                                style="background: rgba(255,255,255,0.1); padding: 4px 10px; border-radius: 20px; font-size: 0.8rem; cursor: pointer;">HTML</span>
+                            <span
+                                style="background: rgba(255,255,255,0.1); padding: 4px 10px; border-radius: 20px; font-size: 0.8rem; cursor: pointer;">CSS</span>
+                            <span
+                                style="background: rgba(255,255,255,0.1); padding: 4px 10px; border-radius: 20px; font-size: 0.8rem; cursor: pointer;">JS</span>
+                            <span
+                                style="background: rgba(255,255,255,0.1); padding: 4px 10px; border-radius: 20px; font-size: 0.8rem; cursor: pointer;">SQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Blur Card -->
+                    <div class="glass-card floating-card card-3">
+                        <div style="height: 100%; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 3rem; opacity: 0.5; cursor: pointer;">✨</span>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <br><br><br>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <a href="/" class="footer-logo">AsuraX</a>
+                <p style="font-size: 0.9rem; max-width: 300px; cursor: pointer;">
+                    Empowering careers with AI-driven resume building technology. Simple, fast, and professional.
+                </p>
+                <p style="font-size: 0.8rem; color: var(--text-muted); cursor: none;">© 2026 AsuraX. All rights
+                    reserved.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4 style="cursor: pointer;">Product</h4>
+                <ul>
+                    <li><a href="/resume-ai">Resume Builder</a></li>
+                    <li><a href="/resume-ai/templates">Templates</a></li>
+                    <li><a href="/cloud-savi">Cloud Savi</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4 style="cursor: pointer;">Company</h4>
+                <ul>
+                    <li><a href="/about">About Us</a></li>
+                    <li><a href="/dev-me">Developers</a></li>
+                    <li><a href="/privacy-policy">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4 style="cursor: pointer;">Connect</h4>
+                <ul>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Theme Toggle Button -->
+    <button id="theme-toggle-btn" class="theme-toggle" onclick="toggleTheme()" title="Toggle Theme">☀️</button>
+
+</body>
+
+</html>
